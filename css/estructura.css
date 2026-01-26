@@ -18,8 +18,26 @@
         background-color: red;
         padding: 15px;
         color: white;
+        display: flex;
         text-align: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+
     }
+    a{
+        text-decoration: none;
+        background-color: darkgray;
+        padding: 5px 10px;
+        min-width: 100px;
+        border-radius: 30px;
+        color: black !important;
+
+    }
+    a:hover{
+        background-color: yellow;
+        cursor: pointer;
+    }   
     .main{
         flex: 1;
         display: flex;
